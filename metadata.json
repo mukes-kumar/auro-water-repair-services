@@ -1,0 +1,6 @@
+{
+  "name": "Auro Water Purifier Services",
+  "description": "Independent water purifier repair, RO servicing, filter replacement, membrane checks, leakage repair, and installation services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
